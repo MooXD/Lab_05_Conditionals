@@ -9,7 +9,6 @@ public class BirthMonth {
 
         if (in.hasNextInt()) {
             month = in.nextInt();
-        } else {
         }
 
         if (month == 1) {
